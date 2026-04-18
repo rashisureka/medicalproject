@@ -23,28 +23,29 @@ function SearchResultsContent() {
     city: ""
   });
 
-  // Phase 1: Initial Intelligence Extraction
+  // Phase 1: Initial Intelligence Extraction — now calls Django backend
   useEffect(() => {
     async function runInitialAnalysis() {
-      // REQUIREMENT: Check if we've already performed this specific search to skip animations on 'back' navigation
       const skipAnimation = sessionStorage.getItem(`search_animation_skip_${query}`);
 
       try {
-        const res = await fetch(`/api/orchestrate?query=${encodeURIComponent(query)}`);
+        // Call Django orchestration API instead of Next.js mock
+        const res = await fetch(`http://localhost:8000/api/orchestrate/?query=${encodeURIComponent(query)}`);
         const data = await res.json();
         setOrchestrationData(data);
         setEditedDetails(data.patientDetails);
 
-        // Fetch hospitals immediately if we are skipping animation
         if (skipAnimation === 'true') {
-          const hospRes = await fetch(`/api/hospitals?category=${encodeURIComponent(data.clinicalCategory)}&city=${encodeURIComponent(data.patientDetails.city)}`);
+          // Fetch hospitals from Django backend
+          const hospRes = await fetch(
+            `http://localhost:8000/api/hospitals-by-procedure/?procedure=${encodeURIComponent(data.translatedProcedure)}&city=${encodeURIComponent(data.patientDetails.city)}`
+          );
           const hospData = await hospRes.json();
           setHospitals(hospData.hospitals);
           setSearchStage('COMPLETE');
           return;
         }
         
-        // Normal flow: Artificial delay for "impressive" animation
         setTimeout(() => {
           setSearchStage('VERIFYING');
         }, 2200);
@@ -60,15 +61,15 @@ function SearchResultsContent() {
     setSearchStage('RETRIEVING');
     
     try {
-      // Fetch hospitals based on verified details
-      const hospRes = await fetch(`/api/hospitals?category=${encodeURIComponent(orchestrationData.clinicalCategory)}&city=${encodeURIComponent(editedDetails.city)}`);
+      // Fetch hospitals from Django backend
+      const hospRes = await fetch(
+        `http://localhost:8000/api/hospitals-by-procedure/?procedure=${encodeURIComponent(orchestrationData.translatedProcedure)}&city=${encodeURIComponent(editedDetails.city)}`
+      );
       const hospData = await hospRes.json();
       setHospitals(hospData.hospitals);
       
-      // Store skip flag for future 'back' navigations
       sessionStorage.setItem(`search_animation_skip_${query}`, 'true');
 
-      // Another transition delay
       setTimeout(() => {
         setSearchStage('COMPLETE');
       }, 1800);
@@ -193,7 +194,15 @@ function SearchResultsContent() {
 
           <div className={styles.cardList}>
             {hospitals.map((h) => (
-              <article key={h.name} className={styles.hospitalCard} onClick={() => router.push(`/hospital-details?hospital=${encodeURIComponent(h.name)}`)}>
+              <article
+                key={h.name}
+                className={styles.hospitalCard}
+                onClick={() =>
+                  router.push(
+                    `/hospital-details?hospital=${encodeURIComponent(h.name)}&hospital_id=${h.hospital_id}&procedure=${encodeURIComponent(orchestrationData?.translatedProcedure || '')}`
+                  )
+                }
+              >
                 <div className={styles.imageContainer}>
                   <img src={h.image} alt={h.name} className={styles.hospitalImg} />
                   <div className={styles.imageOverlayGradient}></div>
@@ -271,7 +280,14 @@ function SearchResultsContent() {
             <div className={styles.confidenceBar}><div style={{ width: orchestrationData?.baseConfidenceScore }}></div></div>
           </div>
 
-          <button className="btn-primary" onClick={() => router.push("/cost-estimate")}>
+          <button
+            className="btn-primary"
+            onClick={() =>
+              router.push(
+                `/cost-estimate?procedure=${encodeURIComponent(orchestrationData?.translatedProcedure || '')}&city=${encodeURIComponent(editedDetails.city)}`
+              )
+            }
+          >
             Customise My Detailed Estimate →
           </button>
         </main>
