@@ -1,0 +1,226 @@
+.page { min-height: 100vh; background: var(--surface-bg); }
+.header { padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; background: #fff; border-bottom: 1px solid var(--border-light); }
+.title { font-size: 0.9375rem; color: var(--primary); font-weight: 600; }
+.tabs { margin: 10px 16px 0; padding: 4px; border-radius: 12px; background: #f1f5f9; display: flex; gap: 4px; border: none; }
+.tab { flex: 1; border: none; background: transparent; padding: 10px 14px; border-radius: 8px; font-size: 0.8125rem; font-weight: 600; cursor: pointer; color: #64748b; transition: all 0.2s; }
+.tabActive { background: #fff; color: var(--primary); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.body { padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+.subHeader { color: var(--text-muted); font-size: 0.75rem; }
+.filterRow { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; padding-bottom: 8px; margin: 0 -16px; padding-left: 16px; padding-right: 16px; }
+.filterPill { white-space: nowrap; background: #fff; border: 1px solid var(--border-gray); border-radius: 999px; padding: 8px 14px; font-size: 0.75rem; font-weight: 600; cursor: pointer; color: var(--text-muted); }
+.cardList { display: flex; flex-direction: column; gap: 10px; }
+.hospitalCard { background: #fff; border: 1px solid var(--border-light); border-radius: 16px; box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column; cursor: pointer; padding: 0; margin-bottom: 6px; }
+.imageContainer { position: relative; width: 100%; height: 180px; }
+.hospitalImg { width: 100%; height: 100%; object-fit: cover; }
+.imageOverlayGradient { position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); }
+.costOverlay { position: absolute; bottom: 12px; left: 14px; font-family: var(--font-poppins); font-weight: 700; font-size: 1.15rem; color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,0.5); letter-spacing: -0.02em; }
+.carouselDots { position: absolute; bottom: 18px; right: 14px; display: flex; gap: 4px; }
+.dotActive { width: 5px; height: 5px; background: #fff; border-radius: 50%; box-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+.dotInactive { width: 5px; height: 5px; background: rgba(255,255,255,0.4); border-radius: 50%; }
+.bookmarkBtn { position: absolute; top: 12px; right: 12px; background: rgba(255, 255, 255, 0.9); border: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--text-primary); cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.cardInfo { padding: 14px; display: flex; flex-direction: column; gap: 6px; }
+.titleRow { display: flex; justify-content: space-between; align-items: flex-start; }
+.titleLeft { flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.hospitalName { display: flex; align-items: center; gap: 6px; font-family: var(--font-poppins); font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin: 0; line-height: 1.2; letter-spacing: -0.01em; }
+.subInfo { display: flex; align-items: center; gap: 4px; color: var(--text-muted); font-size: 0.8125rem; }
+.dot { font-size: 0.8rem; color: #d1d5db; margin: 0 2px; }
+.ratingBox { display: flex; flex-direction: column; align-items: flex-end; }
+.ratingBadge { display: flex; align-items: center; justify-content: center; gap: 2px; background: #166534; color: #fff; padding: 3px 6px; border-radius: 8px; font-size: 0.75rem; font-weight: 700; min-width: 44px; }
+.reviewCount { font-size: 0.6rem; color: var(--text-hint); margin-top: 3px; font-weight: 500; }
+.divider { height: 1px; border-top: 1px dashed var(--border-gray); margin: 6px 0 2px; }
+.offerRow { display: flex; align-items: center; gap: 6px; }
+.procedureInfo { text-align: center; margin-bottom: 8px; display: flex; flex-direction: column; align-items: center; }
+.procedureChip { background: #f3f4f6; color: #4b5563; border-radius: 999px; padding: 4px 10px; font-size: 0.65rem; font-weight: 700; display: inline-flex; align-items: center; gap: 4px; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+.procedureName { font-family: var(--font-poppins); font-size: 1.4rem; font-weight: 700; color: var(--text-primary); margin: 0 0 4px; }
+.procedureDesc { font-size: 0.8125rem; color: var(--text-muted); margin: 0; }
+.receiptCard { background: #fff; border-radius: 16px; border: 1px solid var(--border-gray); box-shadow: 0 4px 12px rgba(0,0,0,0.03); overflow: hidden; margin-bottom: 12px; }
+.receiptHeader { background: #f8fafc; padding: 12px 16px; font-family: var(--font-poppins); font-size: 0.95rem; font-weight: 600; color: var(--text-primary); border-bottom: 1px dashed var(--border-gray); }
+.receiptBody { padding: 4px 16px 16px; }
+.itemRow { display: flex; justify-content: space-between; align-items: center; font-size: 0.8125rem; padding: 10px 0; color: var(--text-primary); }
+.itemLabel { display: flex; align-items: center; gap: 8px; color: #4b5563; }
+.receiptDivider { height: 1px; border-top: 2px dashed #e5e7eb; margin: 8px 0; }
+.totalRow { display: flex; justify-content: space-between; align-items: center; font-family: var(--font-poppins); font-size: 1rem; font-weight: 700; padding-top: 8px; color: var(--text-primary); }
+.confidenceBox { background: linear-gradient(145deg, #f0fdf4, #dcfce7); border-radius: 16px; border: 1px solid #bbf7d0; padding: 16px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 6px; }
+.confidenceHeader { display: flex; align-items: center; gap: 6px; color: #065f46; font-family: var(--font-poppins); font-size: 0.95rem; }
+.confidenceBox p { color: #166534; font-size: 0.75rem; line-height: 1.4; margin: 0; }
+.confidenceBar { height: 8px; background: rgba(255,255,255,0.6); border-radius: 999px; margin-top: 4px; overflow: hidden; }
+.confidenceBar > div { height: 100%; background: linear-gradient(90deg, #10b981, #047857); border-radius: 999px; }
+
+/* Multi-stage Search Animation & Modal Styles */
+.discoveryOverlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #fff;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  items-align: center;
+  justify-content: center;
+  padding: 32px;
+  text-align: center;
+}
+
+.aiCircle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--primary-light) 0%, #fff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.aiCircle::after {
+  content: '';
+  position: absolute;
+  width: 100%; height: 100%;
+  border-radius: 50%;
+  border: 2px solid var(--primary);
+  animation: pulseRotate 2s infinite ease-in-out;
+}
+
+@keyframes pulseRotate {
+  0% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.3); opacity: 0.4; }
+  100% { transform: scale(1); opacity: 0.8; }
+}
+
+.stageText {
+  font-family: var(--font-poppins);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.stageSubtext {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  max-width: 260px;
+  margin: 0 auto;
+}
+
+.discoveryLoader {
+  margin-top: 40px;
+  width: 200px;
+  height: 6px;
+  background: #f1f5f9;
+  border-radius: 99px;
+  overflow: hidden;
+  display: inline-block;
+}
+
+.loaderBar {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 99px;
+  animation: loadingProgress 3s infinite ease-in-out;
+}
+
+@keyframes loadingProgress {
+  0% { width: 0%; transform: translateX(-100%); }
+  50% { width: 100%; transform: translateX(0%); }
+  100% { width: 0%; transform: translateX(100%); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Verification Modal */
+.modalBackdrop {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+  z-index: 110;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.modalContent {
+  width: 100%;
+  max-width: 380px;
+  background: #fff;
+  border-radius: 28px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  animation: modalScaleUp 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes modalScaleUp {
+  from { opacity: 0; transform: scale(0.9) translateY(20px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.modalTitle {
+  font-family: var(--font-poppins);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.detailRow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.detailLabel {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-left: 4px;
+}
+
+.detailInput {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  outline: none;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.detailInput:focus {
+  border-color: var(--primary);
+  background: #fff;
+  box-shadow: 0 0 0 4px var(--primary-light);
+}
+
+.verifiedBadge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #166534;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 6px 12px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 5;
+  letter-spacing: 0.02em;
+}

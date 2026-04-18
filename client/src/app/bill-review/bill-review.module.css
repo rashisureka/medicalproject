@@ -1,0 +1,16 @@
+.page { min-height:100vh; display:flex; flex-direction:column; background:var(--surface-bg); }
+.header { padding:14px 16px; background:#fff; border-bottom:1px solid var(--border-light); display:flex; justify-content:space-between; align-items:center; }
+
+.body { padding:16px; flex:1; display:flex; flex-direction:column; gap:20px; }
+
+.gauge { position:relative; width:180px; height:90px; }
+.svgArc { width:100%; height:100%; }
+.arcFill { stroke-dasharray: 130; stroke-dashoffset: 130; animation:fillArc 1.5s ease-out forwards; }
+@keyframes fillArc { to { stroke-dashoffset: 27; /* 79% of 130 roughly */ } }
+
+.gaugeText { position:absolute; bottom:0; left:0; width:100%; text-align:center; }
+
+.badgeGreen { display:inline-block; margin-top:4px; font-size:0.625rem; font-weight:700; color:#15803d; background:#dcfce7; padding:4px 8px; border-radius:4px; }
+.badgeAmber { display:inline-block; margin-top:4px; font-size:0.625rem; font-weight:700; color:#b45309; background:#fef3c7; padding:4px 8px; border-radius:4px; border:1px solid #fde68a; }
+
+.footer { padding:14px 16px calc(14px + env(safe-area-inset-bottom, 8px)); background:#fff; border-top:1px solid var(--border-gray); }

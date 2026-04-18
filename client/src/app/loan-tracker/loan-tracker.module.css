@@ -1,0 +1,22 @@
+.page { min-height:100vh; display:flex; flex-direction:column; background:var(--surface-bg); }
+.header { padding:14px 16px; background:#fff; border-bottom:1px solid var(--border-light); display:flex; justify-content:space-between; align-items:center; }
+
+.body { padding:16px; flex:1; display:flex; flex-direction:column; gap:20px; }
+
+.cobrand { display:flex; justify-content:center; align-items:center; gap:4px; font-size:0.625rem; color:var(--text-muted); margin-bottom:16px; }
+
+.heroCard { background:linear-gradient(135deg,var(--primary),#145a37); padding:16px; border-radius:12px; text-align:center; box-shadow:var(--shadow-lg); }
+
+.pillRow { display:flex; gap:10px; margin-top:12px; }
+.pill { padding:10px 14px; border-radius:999px; background:rgba(255,255,255,0.2); color:#fff; font-size:0.8125rem; font-weight:600; display:flex; align-items:center; gap:3px; }
+
+.timeline { display:flex; flex-direction:column; gap:16px; }
+.nodeRow { display:flex; align-items:center; gap:10px; }
+.nodeDot { width:10px; height:10px; border-radius:50%; border:2px solid #9ca3af; }
+.doneDot { background:#22c55e; border-color:#22c55e; }
+.activeDot { background:#22c55e; border-color:#22c55e; animation:pulse 1s infinite alternate; }
+@keyframes pulse { from { opacity:0.4; transform:scale(0.85); } to { opacity:1; transform:scale(1); } }
+
+.scheduleRow { display:flex; justify-content:space-between; align-items:center; padding:12px; border-bottom:1px solid var(--border-light); }
+.scheduleRowActive { display:flex; justify-content:space-between; align-items:center; padding:12px; border-bottom:1px solid var(--border-light); background:var(--primary-light); }
+.scheduleRowBlur { display:flex; justify-content:space-between; align-items:center; padding:12px; opacity:0.4; }

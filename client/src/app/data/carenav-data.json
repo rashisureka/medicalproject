@@ -1,0 +1,400 @@
+{
+  "hospitals": [
+    {
+      "id": "apollo-nagpur",
+      "name": "Apollo Nagpur",
+      "shortName": "Apollo",
+      "location": "Nagpur, Maharashtra",
+      "city": "Nagpur",
+      "rating": 4.5,
+      "reviews": "1,200 reviews",
+      "distance": "3.2 km",
+      "beds": "450 beds",
+      "emergency": "24/7 Em",
+      "accreditation": ["NABH", "JCI"],
+      "cashless": true,
+      "nabh": true,
+      "images": [
+        { "color": "linear-gradient(135deg, #A8C9B4, #5C9A78)" },
+        { "color": "#d4b18c" },
+        { "color": "#2c4c5a", "overlay": "+12" }
+      ],
+      "insurersAccepted": ["Star Health", "HDFC Ergo", "ICICI Lombard"],
+      "doctors": [
+        { "name": "Dr. A. Kulkarni", "specialty": "Interventional Cardiology", "rating": 4.8 },
+        { "name": "Dr. R. Mehta", "specialty": "Cardiac Surgery", "rating": 4.7 },
+        { "name": "Dr. S. Iyer", "specialty": "Cardiac Surgery", "rating": 4.6 }
+      ],
+      "patientReviews": [
+        { "text": "Smooth cashless admission and transparent billing." },
+        { "text": "Doctors explained every step clearly. Staff was supportive." }
+      ],
+      "mapLabel": "Directions via Google Maps",
+      "costRange": {
+        "min": "₹1,35,000",
+        "max": "₹1,82,000",
+        "minRaw": 135000,
+        "maxRaw": 182000
+      },
+      "confidence": "91%"
+    },
+    {
+      "id": "wockhardt-hospital",
+      "name": "Wockhardt Hospital",
+      "shortName": "Wockhardt",
+      "location": "Nagpur, Maharashtra",
+      "city": "Nagpur",
+      "rating": 4.3,
+      "reviews": "860 reviews",
+      "distance": "5.1 km",
+      "beds": "320 beds",
+      "emergency": "24/7 Em",
+      "accreditation": ["NABH"],
+      "cashless": true,
+      "nabh": true,
+      "images": [
+        { "color": "linear-gradient(135deg, #B4C9D4, #5A7C8F)" },
+        { "color": "#b8d4c8" },
+        { "color": "#3a5c5a", "overlay": "+8" }
+      ],
+      "insurersAccepted": ["Star Health", "HDFC Ergo", "Max Bupa"],
+      "doctors": [
+        { "name": "Dr. P. Deshmukh", "specialty": "Interventional Cardiology", "rating": 4.6 },
+        { "name": "Dr. N. Joshi", "specialty": "Cardiac Surgery", "rating": 4.5 }
+      ],
+      "patientReviews": [
+        { "text": "Good cardiac department with modern equipment." },
+        { "text": "Wait times could be shorter but overall good care." }
+      ],
+      "mapLabel": "Directions via Google Maps",
+      "costRange": {
+        "min": "₹1,20,000",
+        "max": "₹1,74,000",
+        "minRaw": 120000,
+        "maxRaw": 174000
+      },
+      "confidence": "88%"
+    },
+    {
+      "id": "sevenstar-hospital",
+      "name": "SevenStar Hospital",
+      "shortName": "SevenStar",
+      "location": "Nagpur, Maharashtra",
+      "city": "Nagpur",
+      "rating": 4.2,
+      "reviews": "540 reviews",
+      "distance": "6.4 km",
+      "beds": "280 beds",
+      "emergency": "24/7 Em",
+      "accreditation": ["NABH"],
+      "cashless": false,
+      "nabh": true,
+      "images": [
+        { "color": "linear-gradient(135deg, #C9B4A8, #9A7C5C)" },
+        { "color": "#c8b8a8" },
+        { "color": "#4c3a2c", "overlay": "+5" }
+      ],
+      "insurersAccepted": ["Star Health", "New India Assurance"],
+      "doctors": [
+        { "name": "Dr. V. Sharma", "specialty": "Cardiac Surgery", "rating": 4.4 },
+        { "name": "Dr. M. Patil", "specialty": "Interventional Cardiology", "rating": 4.3 }
+      ],
+      "patientReviews": [
+        { "text": "Affordable option with competent staff." },
+        { "text": "Clean facilities and friendly nurses." }
+      ],
+      "mapLabel": "Directions via Google Maps",
+      "costRange": {
+        "min": "₹1,08,000",
+        "max": "₹1,60,000",
+        "minRaw": 108000,
+        "maxRaw": 160000
+      },
+      "confidence": "84%"
+    },
+    {
+      "id": "kingsway-hospital",
+      "name": "Kingsway Hospital",
+      "shortName": "Kingsway",
+      "location": "Nagpur, Maharashtra",
+      "city": "Nagpur",
+      "rating": 4.5,
+      "reviews": "980 reviews",
+      "distance": "2.8 km",
+      "beds": "350 beds",
+      "emergency": "24/7 Em",
+      "accreditation": ["NABH"],
+      "cashless": true,
+      "nabh": true,
+      "images": [
+        { "color": "linear-gradient(135deg, #A8B4C9, #5C6E9A)" },
+        { "color": "#c8d4b8" },
+        { "color": "#2c4c3a", "overlay": "+6" }
+      ],
+      "insurersAccepted": ["Star Health", "HDFC Ergo", "ICICI Lombard", "Max Bupa"],
+      "doctors": [
+        { "name": "Dr. R. Agarwal", "specialty": "General Surgery", "rating": 4.7 },
+        { "name": "Dr. S. Kumar", "specialty": "Cardiology", "rating": 4.6 }
+      ],
+      "patientReviews": [
+        { "text": "Excellent care and very supportive nursing staff." },
+        { "text": "Modern facilities with quick admission process." }
+      ],
+      "mapLabel": "Directions via Google Maps",
+      "costRange": {
+        "min": "₹1,25,000",
+        "max": "₹1,78,000",
+        "minRaw": 125000,
+        "maxRaw": 178000
+      },
+      "confidence": "89%"
+    }
+  ],
+
+  "procedure": {
+    "id": "coronary-angioplasty",
+    "name": "Coronary Angioplasty",
+    "icdCode": "I25.10",
+    "lineItems": [
+      { "label": "Surgeon fee", "range": "₹35,000 - ₹50,000" },
+      { "label": "Hospital stay", "range": "₹20,000 - ₹42,000" },
+      { "label": "Stent", "range": "₹28,000 - ₹55,000" },
+      { "label": "ICU", "range": "₹10,000 - ₹28,000" },
+      { "label": "Pharmacy", "range": "₹9,000 - ₹18,000" }
+    ],
+    "totalRange": {
+      "min": "₹1,24,000",
+      "max": "₹1,90,000",
+      "minRaw": 124000,
+      "maxRaw": 190000
+    },
+    "confidence": "Based on similar claims in your city and insurer network",
+    "confidenceScore": 88
+  },
+
+  "costEstimateConfig": {
+    "baseCost": 145000,
+    "roomTypes": [
+      { "name": "General Ward", "extraCost": 0 },
+      { "name": "Semi-Private", "extraCost": 12000 },
+      { "name": "Private Suite", "extraCost": 28000 },
+      { "name": "Deluxe Suite", "extraCost": 45000 }
+    ],
+    "implantTypes": [
+      { "name": "Bare Metal Stent", "extraCost": 0, "priceRange": "₹28,000-₹40,000", "description": "Standard durable option" },
+      { "name": "Drug-Eluting Stent", "extraCost": 22000, "priceRange": "₹45,000-₹65,000", "description": "Lower restenosis risk" },
+      { "name": "Biodegradable Stent", "extraCost": 36000, "priceRange": "₹60,000-₹80,000", "description": "Absorbable advanced option" }
+    ],
+    "mealPlans": [
+      { "name": "Standard", "extraCost": 0 },
+      { "name": "Vegetarian Special", "extraCost": 2500 },
+      { "name": "Dietician-Managed", "extraCost": 5500 }
+    ],
+    "stayRange": {
+      "min": 2,
+      "max": 12,
+      "default": 4,
+      "perDayExcess": 6000
+    },
+    "typicalStayNote": "Typical range: 3-6 days depending on recovery."
+  },
+
+  "insurance": {
+    "provider": "Star Health",
+    "planName": "Star Health Optima",
+    "planType": "Family Floater Gold",
+    "policyNumber": "--4521",
+    "memberId": "AMH-9928-112",
+    "sumInsured": "₹10,00,000",
+    "sumInsuredRaw": 1000000,
+    "available": "₹8,45,000",
+    "availableRaw": 845000,
+    "coPay": "10%",
+    "active": true
+  },
+
+  "insuranceCoverage": {
+    "estimateRaw": 110000,
+    "estimate": "₹1,10,000",
+    "outOfPocket": "₹52,000",
+    "outOfPocketRaw": 52000,
+    "loanNeeded": "₹50,000",
+    "loanNeededRaw": 50000
+  },
+
+  "preAuth": {
+    "procedure": "Coronary Angioplasty",
+    "icdCode": "I25.10",
+    "insurer": "Star Health",
+    "hospital": "Apollo Hospitals",
+    "hospitalCashless": true,
+    "policyLastFour": "--4521",
+    "coverageChecks": [
+      {
+        "type": "green",
+        "icon": "verified",
+        "message": "Procedure is covered under your policy ✓"
+      },
+      {
+        "type": "amber",
+        "icon": "warning_amber",
+        "message": "Note: Pre-existing cardiac conditions may have 2-year waiting clause — verify with insurer"
+      }
+    ]
+  },
+
+  "user": {
+    "fullName": "Priya Sharma",
+    "shortName": "Priya",
+    "initials": "PS",
+    "phone": "+91 9876543210",
+    "email": "priya.sharma@example.com",
+    "verified": true,
+    "medicalHistory": [
+      { "icon": "favorite", "label": "Diabetes Type 2" },
+      { "icon": "air", "label": "Asthma" }
+    ]
+  },
+
+  "claim": {
+    "id": "clm-2024-0847",
+    "displayId": "CLM-2024-0847",
+    "hospital": "Apollo Nagpur",
+    "status": [
+      { "label": "Hospital selected", "date": "Mar 12", "status": "done" },
+      { "label": "Pre-auth submitted", "date": "Mar 13", "sub": "Auto-generated in 40 sec", "status": "done" },
+      { "label": "Treatment completed", "date": "Mar 15", "status": "done" },
+      { "label": "Documents scanned", "date": "Mar 16", "sub": "8 of 8 extracted", "status": "done" },
+      { "label": "Claim submitted", "date": "Mar 17", "sub": "One-tap · 11:42 AM", "status": "done" },
+      {
+        "label": "Under TPA review",
+        "date": "Mar 18",
+        "status": "active",
+        "action": {
+          "message": "Star Health needs your discharge summary page 3",
+          "buttonLabel": "Upload Now"
+        }
+      },
+      { "label": "Settlement triggered", "status": "wait" },
+      { "label": "Amount credited", "status": "wait" }
+    ],
+    "updates": [
+      { "message": "Your claim has been forwarded to the Star Health approval desk. No action needed right now." },
+      { "message": "We've flagged an issue with page 3 of your discharge summary. Please upload a clearer photo." }
+    ],
+    "prediction": {
+      "label": "Predicted Settlement",
+      "date": "Expected by Mar 20",
+      "progress": 70
+    }
+  },
+
+  "billReview": {
+    "overallScore": 79,
+    "scoreLabel": "Strong claim — likely to be approved",
+    "items": [
+      {
+        "label": "Surgery & OT Charges",
+        "benchmark": "Benchmark: ₹60,000–₹80,000",
+        "amount": "₹75,000",
+        "status": "within"
+      },
+      {
+        "label": "ICU Stay (3 days)",
+        "benchmark": "Benchmark: ₹6,000–₹9,000/day",
+        "amount": "₹36,000",
+        "status": "above",
+        "explanation": "ICU: ₹12,000/day vs benchmark ₹6,000–₹9,000 · Note added to claim package justifying clinical necessity for isolation due to comorbidities."
+      },
+      {
+        "label": "Consumables & Meds",
+        "benchmark": "Benchmark: ₹15,000–₹25,000",
+        "amount": "₹22,000",
+        "status": "within"
+      }
+    ]
+  },
+
+  "claimPackage": {
+    "totalAmount": "₹2,40,000",
+    "documentCount": 8,
+    "checks": [
+      "Patient demographics",
+      "Policy number + coverage verification",
+      "Pre-authorization reference #PA-2024-8127",
+      "Diagnosis: ICD-10 I25.10",
+      "Procedure code",
+      "Itemised bill (benchmarked)",
+      "Discharge summary",
+      "Lab reports"
+    ],
+    "claimConfidence": 79,
+    "preAuthRef": "PA-2024-8127"
+  },
+
+  "documentUpload": {
+    "tabs": ["Discharge Summary", "Hospital Bill", "Lab Reports", "Prescriptions", "Doctor Notes"],
+    "extractedFields": [
+      { "label": "Procedure", "value": "Coronary Angioplasty" },
+      { "label": "Dates", "value": "12 Mar 2024 - 15 Mar 2024" },
+      { "label": "Doctor", "value": "Dr. Ramesh K." },
+      { "label": "Total Bill", "value": "₹2,40,000", "isMono": true, "highlight": true }
+    ]
+  },
+
+  "loanConfig": {
+    "defaultAmount": 50000,
+    "minAmount": 10000,
+    "maxAmount": 200000,
+    "step": 10000,
+    "defaultTenure": 12,
+    "tenureOptions": [6, 12, 24],
+    "monthlyRate": 0.015
+  },
+
+  "compareConfig": {
+    "chips": ["Private Suite", "Senior Consultant", "Drug-Eluting Stent", "4-day stay"],
+    "rows": [
+      { "hospitalId": "apollo-nagpur", "name": "Apollo Nagpur", "estimate": "₹1,52,000", "nabh": "Yes", "cashless": "Yes", "rating": "4.5", "distance": "3.2 km" },
+      { "hospitalId": "wockhardt-hospital", "name": "Wockhardt Hospital", "estimate": "₹1,61,000", "nabh": "Yes", "cashless": "Yes", "rating": "4.3", "distance": "5.1 km" },
+      { "hospitalId": "sevenstar-hospital", "name": "SevenStar Hospital", "estimate": "₹1,44,000", "nabh": "Yes", "cashless": "No", "rating": "4.2", "distance": "6.4 km" }
+    ],
+    "recommendedHospitalId": "apollo-nagpur"
+  },
+
+  "home": {
+    "specialties": [
+      { "icon": "favorite", "label": "Cardiology" },
+      { "icon": "orthopedics", "label": "Orthopaedics" },
+      { "icon": "biotech", "label": "Oncology" },
+      { "icon": "psychology", "label": "Neurology" },
+      { "icon": "healing", "label": "General Surgery" },
+      { "icon": "pregnant_woman", "label": "Maternity" }
+    ],
+    "recentHospitals": [
+      {
+        "hospitalId": "kingsway-hospital",
+        "name": "Kingsway Hospital",
+        "location": "Nagpur",
+        "rating": 4.5,
+        "cashless": true,
+        "nabh": true,
+        "imageBg": "#c5d8d1"
+      },
+      {
+        "hospitalId": "sevenstar-hospital",
+        "name": "SevenStar",
+        "location": "Nagpur",
+        "rating": 4.2,
+        "cashless": true,
+        "nabh": true,
+        "imageBg": "#d1e5e0"
+      }
+    ],
+    "activeClaimBanner": {
+      "claimId": "CLM-2024-0847",
+      "title": "Claim CLM-2024-0847 is under review",
+      "subtitle": "Expected settlement by Mar 20"
+    }
+  }
+}

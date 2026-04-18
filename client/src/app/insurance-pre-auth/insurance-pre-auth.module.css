@@ -1,0 +1,26 @@
+.page { min-height:100vh; display:flex; flex-direction:column; background:var(--surface-white); }
+.header { padding:14px 16px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-light); }
+
+.body { padding:16px; flex:1; display:flex; flex-direction:column; gap:20px; }
+
+.infoCard { display:flex; align-items:center; gap:8px; padding:12px 14px; background:var(--primary-light); color:var(--primary); border-radius:12px; font-size:0.75rem; font-weight:600; border:1px solid var(--border-light); }
+
+.sumRow { display:flex; justify-content:space-between; align-items:flex-start; padding-bottom:12px; border-bottom:1px solid var(--border-gray); }
+.sumRow:last-child { border-bottom:none; padding-bottom:0; }
+.sumLabel { font-size:0.75rem; color:var(--text-muted); font-weight:500; }
+.sumVal { font-size:0.875rem; font-weight:600; text-align:right; }
+
+.coverageSection { display:flex; flex-direction:column; gap:12px; animation:fadeInUp 0.4s ease-out; }
+.covGreen { display:flex; align-items:center; gap:12px; padding:14px; background:#f0fdf4; color:#15803d; border:1px solid #bbf7d0; border-radius:12px; font-size:0.8125rem; font-weight:600; }
+.covAmber { display:flex; align-items:flex-start; gap:12px; padding:14px; background:#fffbeb; color:#b45309; border:1px solid #fde68a; border-radius:12px; font-size:0.8125rem; font-weight:600; line-height:1.4; }
+
+.footer { padding:14px 16px calc(14px + env(safe-area-inset-bottom, 8px)); background:#fff; border-top:1px solid var(--border-gray); }
+
+/* Manual Form Fields */
+.manualForm { display:flex; flex-direction:column; gap:16px; }
+.formField { display:flex; flex-direction:column; gap:6px; }
+.formLabel { font-size:0.6875rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.05em; }
+.formInput { width:100%; height:48px; padding:0 14px; background:var(--surface-bg); border:2px solid var(--border-gray); border-radius:10px; font-family:inherit; font-size:0.9375rem; color:var(--text-primary); outline:none; transition:border 0.2s; }
+.formInput:focus { border-color:var(--primary); background:#fff; box-shadow:0 0 0 3px var(--primary-light); }
+.formInput::placeholder { color:var(--text-hint); }
+

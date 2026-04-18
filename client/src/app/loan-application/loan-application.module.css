@@ -1,0 +1,23 @@
+.page { min-height:100vh; display:flex; flex-direction:column; background:var(--surface-white); }
+.header { padding:14px 16px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-light); }
+
+.body { padding:16px; flex:1; display:flex; flex-direction:column; gap:20px; }
+
+.infoCard { display:flex; align-items:center; gap:8px; padding:12px 14px; background:var(--primary-light); color:var(--primary); border-radius:12px; font-size:0.75rem; font-weight:600; border:1px solid var(--border-light); }
+
+.formSection { display:flex; flex-direction:column; gap:16px; }
+.field { display:flex; flex-direction:column; gap:6px; }
+.label { font-size:0.6875rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.05em; }
+.input { width:100%; height:48px; padding:0 14px; background:var(--surface-bg); border:1px solid var(--border-gray); border-radius:10px; font-family:inherit; font-size:0.9375rem; color:var(--text-primary); outline:none; transition:border 0.2s; }
+.input:focus { border-color:var(--primary); background:#fff; box-shadow:0 0 0 3px var(--primary-light); }
+.input[readonly] { color:var(--text-muted); background:transparent; border-color:transparent; padding:0; height:auto; }
+
+.slider { -webkit-appearance:none; width:100%; height:6px; background:var(--border-gray); border-radius:999px; outline:none; margin-top:8px; }
+.slider::-webkit-slider-thumb { -webkit-appearance:none; appearance:none; width:20px; height:20px; border-radius:50%; background:var(--primary); cursor:pointer; }
+.inputWrapIcon { position:relative; }
+.inputWrapIcon .material-icons-outlined { position:absolute; right:12px; top:12px; pointer-events:none; }
+
+.emiCard { background:linear-gradient(135deg,rgba(232,245,238,0.5),rgba(212,237,225,0.5)); border:1px dashed var(--accent); border-radius:12px; padding:16px; text-align:center; }
+.eligibilityNote { display:flex; align-items:center; justify-content:center; gap:8px; }
+
+.footer { padding:14px 16px calc(14px + env(safe-area-inset-bottom, 8px)); background:#fff; border-top:1px solid var(--border-gray); }

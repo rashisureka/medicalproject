@@ -1,0 +1,49 @@
+.page { min-height:100vh; display:flex; flex-direction:column; background:var(--surface-bg); }
+.header { padding:14px 16px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-light); background:#fff; }
+.body { padding:16px; flex:1; display:flex; flex-direction:column; gap:20px; padding-bottom:180px; }
+
+/* Confirmation Banner */
+.confirmBanner { display:flex; align-items:center; gap:12px; padding:16px; background:linear-gradient(135deg,#f0fdf4,#dcfce7); border:1px solid #86efac; border-radius:16px; }
+.confirmIcon { width:48px; height:48px; border-radius:50%; background:#22c55e; color:#fff; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.confirmTitle { font-size:1rem; font-weight:700; color:#166534; }
+.confirmSub { font-size:0.75rem; color:#15803d; margin-top:2px; }
+
+/* Receipt Card */
+.receiptCard { background:#fff; border:2px solid var(--border-gray); border-radius:20px; overflow:hidden; }
+.receiptHeader { background:linear-gradient(135deg,var(--primary),#145a37); padding:20px; color:#fff; text-align:center; }
+.receiptHospital { font-family:var(--font-poppins); font-size:1.25rem; font-weight:700; }
+.receiptProcedure { font-size:0.8125rem; opacity:0.85; margin-top:4px; }
+.receiptBody { padding:20px; display:flex; flex-direction:column; gap:0; }
+.receiptRow { display:flex; justify-content:space-between; align-items:center; padding:14px 0; border-bottom:1px solid var(--border-light); }
+.receiptRow:last-child { border-bottom:none; }
+.receiptLabel { display:flex; align-items:center; gap:10px; font-size:0.8125rem; color:var(--text-muted); font-weight:500; }
+.receiptLabel .material-icons-outlined { font-size:18px; color:var(--primary); }
+.receiptValue { font-size:0.875rem; font-weight:700; color:var(--text-primary); text-align:right; }
+.receiptDivider { height:1px; background:repeating-linear-gradient(90deg, var(--border-gray) 0, var(--border-gray) 6px, transparent 6px, transparent 12px); margin:4px 0; }
+
+/* Cost Section */
+.costSection { background:#fff; border:2px solid var(--border-gray); border-radius:16px; padding:20px; }
+.costTitle { font-family:var(--font-poppins); font-size:0.6875rem; font-weight:800; color:var(--text-muted); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:16px; }
+.costRow { display:flex; justify-content:space-between; align-items:center; padding:8px 0; font-size:0.8125rem; }
+.costLabel { color:var(--text-muted); }
+.costValue { font-weight:700; color:var(--text-primary); font-variant-numeric:tabular-nums; }
+.costTotal { display:flex; justify-content:space-between; align-items:center; padding:16px 0 0; border-top:2px solid var(--text-primary); margin-top:8px; }
+.costTotalLabel { font-size:1rem; font-weight:800; color:var(--text-primary); }
+.costTotalValue { font-size:1.25rem; font-weight:800; color:var(--primary); font-variant-numeric:tabular-nums; }
+
+/* Insurance Match */
+.insuranceMatch { display:flex; align-items:center; gap:10px; padding:14px 16px; background:#ecfdf3; border:1px solid #86efac; border-radius:12px; }
+.insuranceText { font-size:0.8125rem; font-weight:600; color:#166534; }
+
+/* CTA Buttons */
+.ctaSection { display:flex; flex-direction:column; gap:12px; }
+.ctaCard { display:flex; align-items:center; justify-content:space-between; padding:18px 16px; border-radius:16px; border:none; cursor:pointer; font-family:inherit; width:100%; transition:transform 0.15s; }
+.ctaCard:active { transform:scale(0.98); }
+.ctaPrimary { background:linear-gradient(135deg,var(--primary),#145a37); color:#fff; }
+.ctaSecondary { background:#fff; border:2px solid var(--primary); color:var(--primary); }
+.ctaLeft { display:flex; flex-direction:column; text-align:left; gap:2px; }
+.ctaTitle { font-size:0.9375rem; font-weight:700; }
+.ctaSub { font-size:0.6875rem; opacity:0.8; font-weight:500; }
+
+/* Footer */
+.footer { position:fixed; bottom:0; left:0; width:100%; padding:14px 16px calc(14px + env(safe-area-inset-bottom, 8px)); background:#fff; border-top:1px solid var(--border-gray); display:flex; flex-direction:column; gap:12px; z-index:100; }

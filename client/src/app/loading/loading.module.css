@@ -1,0 +1,17 @@
+.page { min-height:100vh; display:flex; flex-direction:column; background:var(--surface-bg); align-items:center; justify-content:center; position:relative; }
+.center { display:flex; flex-direction:column; align-items:center; gap:32px; width:100%; padding:0 32px; }
+
+.spinner { width:64px; height:64px; border-radius:50%; border:3px solid var(--border-light); border-top-color:var(--primary); animation:spin 1s linear infinite; }
+@keyframes spin { 100% { transform:rotate(360deg); } }
+
+.textWrap { display:flex; flex-direction:column; gap:16px; width:100%; max-width:280px; }
+.stageText { font-family:var(--font-dm-sans); display:flex; align-items:center; gap:12px; font-size:0.875rem; font-weight:500; transition:all 0.3s; }
+
+.done { color:var(--text-muted); opacity:0.6; }
+.active { color:var(--text-primary); font-weight:600; opacity:1; transform:translateX(4px); }
+.pending { opacity:0; }
+
+.pulseDot { width:10px; height:10px; background:var(--primary); border-radius:50%; margin:3px; animation:pulse 1s infinite alternate; }
+@keyframes pulse { 0% { opacity:0.3; transform:scale(0.8); } 100% { opacity:1; transform:scale(1.2); } }
+
+.footerText { position:absolute; bottom:32px; font-size:0.75rem; color:var(--text-hint); }
